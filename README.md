@@ -143,22 +143,6 @@ I'm **luvbyte**, a developer passionate about technology, programming, and creat
 
 <div align="center">
 
-  <a href="https://github.com/luvbyte">
-    <img
-      src="https://github-readme-stats.vercel.app/api?username=luvbyte&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=EF93C4&icon_color=FF69B4&text_color=808080"
-      height="180"
-      alt="GitHub statistics for luvbyte"
-    />
-  </a>
-
-  <a href="https://github.com/luvbyte?tab=repositories">
-    <img
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=luvbyte&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=EF93C4&text_color=808080"
-      height="180"
-      alt="Most used programming languages"
-    />
-  </a>
-
   <br /><br />
 
   <a href="https://github.com/luvbyte">
@@ -170,14 +154,6 @@ I'm **luvbyte**, a developer passionate about technology, programming, and creat
   </a>
 
   <br /><br />
-
-  <a href="https://github.com/luvbyte">
-    <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=luvbyte&bg_color=00000000&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&hide_border=true"
-      width="100%"
-      alt="GitHub activity graph"
-    />
-  </a>
 
 </div>
 
