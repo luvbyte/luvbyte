@@ -1,22 +1,7 @@
 <div align="center" id="top">
-
-  <!-- Responsive light/dark banner fix -->
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:EF93C4,50:F8BBD0,100:FF69B4&text=luvbyte&fontColor=FFFFFF&fontSize=64&fontAlignY=38&desc=CODE%20%E2%80%A2%20CREATE%20%E2%80%A2%20INNOVATE&descAlignY=58&descSize=16&animation=fadeIn"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:FF69B4,50:EF93C4,100:F8BBD0&text=luvbyte&fontColor=FFFFFF&fontSize=64&fontAlignY=38&desc=CODE%20%E2%80%A2%20CREATE%20%E2%80%A2%20INNOVATE&descAlignY=58&descSize=16&animation=fadeIn"
-    />
-    <img
-      src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:EF93C4,50:F8BBD0,100:FF69B4&text=luvbyte&fontColor=FFFFFF&fontSize=64&fontAlignY=38&desc=CODE%20%E2%80%A2%20CREATE%20%E2%80%A2%20INNOVATE&descAlignY=58&descSize=16&animation=fadeIn"
-      width="100%"
-      alt="Luvbyte — Code, Create, Innovate"
-    />
-  </picture>
-
+  <p align="center">
+    <img src="./header.gif" width="100%" alt="Luvbyte — Code, Create, Innovate" />
+  </p>
   <br />
 
   <h1>Hey there, I'm luvbyte 👋</h1>
